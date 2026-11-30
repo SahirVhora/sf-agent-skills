@@ -116,6 +116,10 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 #result-count{font-size:12px;color:var(--muted);margin-bottom:12px}
 @page{margin:20mm}
 @media print{#sidebar,#hamburger,#sidebar-overlay,#search-wrap,.chip-row{display:none!important}#main{margin-left:0;padding:0;max-width:100%}.skill-card{break-inside:avoid;border:1px solid #ccc;background:#fff;color:#000}.skill-card .title{color:#000}.skill-card .tagline{color:#333}.skill-card .meta{color:#666}}
+@media screen and (max-width: 700px) {
+  #main { min-width: 0; overflow-wrap: anywhere; }
+  .skill-grid { grid-template-columns: minmax(0, 1fr); }
+}
 </style>
 </head>
 <body>
